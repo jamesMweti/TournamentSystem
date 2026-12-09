@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Forms\FrmDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmFixtures.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmMatchEvents.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmPlayers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmReports.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmResults.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmStandings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmTeams.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmTournaments.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmTournamentTeams.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmUsers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmVenues.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

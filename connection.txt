@@ -1,0 +1,3 @@
+# MySQL connection string (first non-comment line is used).
+# Edit Pwd for your server. Do not commit a real password to GitHub.
+Server=localhost;Port=3306;Database=football_tournament;Uid=root;Pwd=Germ.s#41;AllowPublicKeyRetrieval=True;
